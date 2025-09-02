@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Mga Utos para sa Paglipat mula sa Monogamiya</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 30px;
+            font-size: 2em;
+        }
+
+        .table-container {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #3498db;
+            color: white;
+            font-weight: bold;
+        }
+
+        tr:hover {
+            background-color: #f1f1f1;
+            cursor: pointer;
+            transform: scale(1.02);
+            transition: all 0.3s ease;
+        }
+
+        .content-area {
+            display: none;
+            margin-top: 20px;
+            padding: 20px;
+            background-color: #ecf0f1;
+            border-radius: 8px;
+        }
+
+        .content-area.active {
+            display: block;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .image-gallery {
+            display: flex;
+            justify-content: space-around;
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+
+        .image-item {
+            margin: 10px;
+            position: relative;
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        .image-item img {
+            width: 200px;
+            height: 150px;
+            object-fit: cover;
+            transition: all 0.3s ease;
+        }
+
+        .image-item:hover img {
+            filter: hue-rotate(90deg) saturate(1.5);
+            transform: scale(1.05);
+        }
+
+        .glow-effect {
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from { 
+                text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 15px #e60073, 0 0 20px #e60073;
+                color: #ff0080;
+            }
+            to { 
+                text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #ff4da6, 0 0 40px #ff4da6;
+                color: #ff1493;
+            }
+        }
+
+        .color-changing {
+            animation: colorChange 2s infinite;
+        }
+
+        @keyframes colorChange {
+            0% { color: #e74c3c; }
+            25% { color: #f39c12; }
+            50% { color: #27ae60; }
+            75% { color: #3498db; }
+            100% { color: #9b59b6; }
+        }
+
+        .audio-controls {
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .audio-btn {
+            background-color: #2ecc71;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        .audio-btn:hover {
+            background-color: #27ae60;
+        }
+
+        .close-btn {
+            float: right;
+            background: none;
+            border: none;
+            font-size: 24px;
+            cursor: pointer;
+            color: #95a5a6;
+        }
+
+        .close-btn:hover {
+            color: #e74c3c;
+        }
+
+        .description {
+            margin: 15px 0;
+            padding: 15px;
+            background-color: white;
+            border-left: 4px solid #3498db;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Mga Utos para sa Paglipat mula sa Monogamiya patungo sa Poligamiya o Konkubinato</h1>
+        
+        <div class="table-container">
+            <table id="commandmentsTable">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Utos</th>
+                        <th>Ibig Sabihin</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr data-command="1">
+                        <td>1</td>
+                        <td>Tanggaling ang Monogamiya</td>
+                        <td>Huwag na humahanap ng eksklusibong relasyon. Tuminggap ng hindi-monogamikong istruktura tulad ng poligamiya.</td>
+                    </tr>
+                    <tr data-command="2">
+                        <td>2</td>
+                        <td>Prioritisahin ang Bagong Koneksyon</td>
+                        <td>Fokusin ang pagbuo ng bagong relasyon, huwag manatiling nakatali sa dating kasintahan na lumipat na.</td>
+                    </tr>
+                    <tr data-command="3">
+                        <td>3</td>
+                        <td>Iginuhit ang mga Hangganan</td>
+                        <td>Igalang ang mga kasunduan; huwag pilitin ang pagiging malapit kung may ikatlong partido.</td>
+                    </tr>
+                    <tr data-command="4">
+                        <td>4</td>
+                        <td>Iwasan ang Pagkakasundo</td>
+                        <td>Kung ang dating kasintahan ay naghahanap ng monogamiya o bigamiya, huwag na magbalik-kayumanggi.</td>
+                    </tr>
+                    <tr data-command="5">
+                        <td>5</td>
+                        <td>Ibigay Anghalaga sa Sarili</td>
+                        <td>Gamitin ang oras at lakas upang bumuo ng kayamanan, kaalaman, o bagong relasyon sa halip na manatiling nakatuon sa nakaraan.</td>
+                    </tr>
+                    <tr data-command="6">
+                        <td>6</td>
+                        <td>Tanggapin ang Hindi-Monogamiya</td>
+                        <td>Piliin ang poligamiya/konkubinato bilang malusog na alternatibo sa pangangalunya.</td>
+                    </tr>
+                    <tr data-command="7">
+                        <td>7</td>
+                        <td>Ibigay Halaga sa Intelektwal sa Halip na Romansa</td>
+                        <td>Prioritisahin ang koneksyong intelektwal at karaniwang layunin sa halip na emosyonal na dependensiya.</td>
+                    </tr>
+                    <tr data-command="8">
+                        <td>8</td>
+                        <td>Manatiling Malaya</td>
+                        <td>Manatiling independyente; huwag pabayaan ang iyong mga pinahahalagahan para sa mga inaasahan ng iba.</td>
+                    </tr>
+                    <tr data-command="9">
+                        <td>9</td>
+                        <td>Tanggapin ang Nakaraang Sakit</td>
+                        <td>Aminin ang sakit pero huwag maapektuhan ng ito—lumipat palang ng mas determinado.</td>
+                    </tr>
+                    <tr data-command="10">
+                        <td>10</td>
+                        <td>Tiyakin ang Iyong Landas</td>
+                        <td>Stik sa mga ideyal ng hindi-monogamiya; tanggaling ang lipunan na nagpupwersa na "tumigil" sa monogamiya.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Content Area for Detailed Information -->
+        <div id="contentArea" class="content-area">
+            <button class="close-btn">&times;</button>
+            <h2 id="commandTitle"></h2>
+            <div class="description" id="commandDescription"></div>
+            
+            <div class="image-gallery" id="imageGallery"></div>
+            
+            <div class="audio-controls">
+                <button class="audio-btn" onclick="playVoice()">Pakinggan ang Boses AI</button>
+                <button class="audio-btn" onclick="stopVoice()">Itigil ang Boses</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Data for commandments
+        const commandmentsData = {
+            1: {
+                title: "Tanggaling ang Monogamiya",
+                description: "Huwag na humahanap ng eksklusibong relasyon. Tuminggap ng hindi-monogamikong istruktura tulad ng poligamiya.",
+                images: [
+                    "https://picsum.photos/seed/polygamy1/300/200.jpg",
+                    "https://picsum.photos/seed/nonmonogamy1/300/200.jpg"
+                ]
+            },
+            2: {
+                title: "Prioritisahin ang Bagong Koneksyon",
+                description: "Fokusin ang pagbuo ng bagong relasyon, huwag manatiling nakatali sa dating kasintahan na lumipat na.",
+                images: [
+                    "https://picsum.photos/seed/newconnections1/300/200.jpg",
+                    "https://picsum.photos/seed/movingforward1/300/200.jpg"
+                ]
+            },
+            3: {
+                title: "Iginuhit ang mga Hangganan",
+                description: "Igalang ang mga kasunduan; huwag pilitin ang pagiging malapit kung may ikatlong partido.",
+                images: [
+                    "https://picsum.photos/seed/boundaries1/300/200.jpg",
+                    "https://picsum.photos/seed/respect1/300/200.jpg"
+                ]
+            },
+            4: {
+                title: "Iwasan ang Pagkakasundo",
+                description: "Kung ang dating kasintahan ay naghahanap ng monogamiya o bigamiya, huwag na magbalik-kayumanggi.",
+                images: [
+                    "https://picsum.photos/seed/noreconciliation1/300/200.jpg",
+                    "https://picsum.photos/seed/moveon1/300/200.jpg"
+                ]
+            },
+            5: {
+                title: "Ibigay Anghalaga sa Sarili",
+                description: "Gamitin ang oras at lakas upang bumuo ng kayamanan, kaalaman, o bagong relasyon sa halip na manatiling nakatuon sa nakaraan.",
+                images: [
+                    "https://picsum.photos/seed/selfgrowth1/300/200.jpg",
+                    "https://picsum.photos/seed/personaldevelopment1/300/200.jpg"
+                ]
+            },
+            6: {
+                title: "Tanggapin ang Hindi-Monogamiya",
+                description: "Piliin ang poligamiya/konkubinato bilang malusog na alternatibo sa pangangalunya.",
+                images: [
+                    "https://picsum.photos/seed/polygamyhealthy1/300/200.jpg",
+                    "https://picsum.photos/seed/alternative1/300/200.jpg"
+                ]
+            },
+            7: {
+                title: "Ibigay Halaga sa Intelektwal sa Halip na Romansa",
+                description: "Prioritisahin ang koneksyong intelektwal at karaniwang layunin sa halip na emosyonal na dependensiya.",
+                images: [
+                    "https://picsum.photos/seed/intellectualconnection1/300/200.jpg",
+                    "https://picsum.photos/seed/sharedgoals1/300/200.jpg"
+                ]
+            },
+            8: {
+                title: "Manatiling Malaya",
+                description: "Manatiling independyente; huwag pabayaan ang iyong mga pinahahalagahan para sa mga inaasahan ng iba.",
+                images: [
+                    "https://picsum.photos/seed/independence1/300/200.jpg",
+                    "https://picsum.photos/seed/freedom1/300/200.jpg"
+                ]
+            },
+            9: {
+                title: "Tanggapin ang Nakaraang Sakit",
+                description: "Aminin ang sakit pero huwag maapektuhan ng ito—lumipat palang ng mas determinado.",
+                images: [
+                    "https://picsum.photos/seed/healing1/300/200.jpg",
+                    "https://picsum.photos/seed/movingforward2/300/200.jpg"
+                ]
+            },
+            10: {
+                title: "Tiyakin ang Iyong Landas",
+                description: "Stik sa mga ideyal ng hindi-monogamiya; tanggaling ang lipunan na nagpupwersa na \"tumigil\" sa monogamiya.",
+                images: [
+                    "https://picsum.photos/seed/sticktoyourpath1/300/200.jpg",
+                    "https://picsum.photos/seed/socialpressure1/300/200.jpg"
+                ]
+            }
+        };
+
+        // Audio setup
+        let currentAudio = null;
+
+        function playVoice() {
+            stopVoice(); // Stop any currently playing audio
+            
+            const utterance = new SpeechSynthesisUtterance();
+            utterance.text = document.getElementById('commandDescription').textContent;
+            utterance.lang = 'tl-PH';
+            utterance.rate = 0.9;
+            utterance.pitch = 1;
+            
+            // Add visual effects while speaking
+            const contentArea = document.getElementById('contentArea');
+            contentArea.classList.add('glow-effect');
+            
+            speechSynthesis.speak(utterance);
+            currentAudio = utterance;
+            
+            utterance.onend = () => {
+                contentArea.classList.remove('glow-effect');
+            };
+        }
+
+        function stopVoice() {
+            if (currentAudio && speechSynthesis.speaking) {
+                speechSynthesis.cancel();
+                currentAudio = null;
+                document.getElementById('contentArea').classList.remove('glow-effect');
+            }
+        }
+
+        // Table interaction
+        document.addEventListener('DOMContentLoaded', function() {
+            const tableRows = document.querySelectorAll('#commandmentsTable tbody tr');
+            const contentArea = document.getElementById('contentArea');
+            const closeBtn = document.querySelector('.close-btn');
+            
+            tableRows.forEach(row => {
+                row.addEventListener('click', function() {
+                    const commandNumber = this.getAttribute('data-command');
+                    const commandData = commandmentsData[commandNumber];
+                    
+                    // Update content area
+                    document.getElementById('commandTitle').textContent = commandData.title;
+                    document.getElementById('commandDescription').innerHTML = `<strong>${commandData.description}</strong>`;
+                    
+                    // Update images
+                    const imageGallery = document.getElementById('imageGallery');
+                    imageGallery.innerHTML = '';
+                    
+                    commandData.images.forEach(imageSrc => {
+                        const imgElement = document.createElement('img');
+                        imgElement.src = imageSrc;
+                        imgElement.alt = `${commandData.title} na larawan`;
+                        
+                        const imageItem = document.createElement('div');
+                        imageItem.className = 'image-item';
+                        imageItem.appendChild(imgElement);
+                        imageGallery.appendChild(imageItem);
+                    });
+                    
+                    // Show content area
+                    contentArea.classList.add('active');
+                    
+                    // Start color changing effect
+                    const description = document.getElementById('commandDescription');
+                    description.classList.add('color-changing');
+                    
+                    // Remove color changing after 10 seconds
+                    setTimeout(() => {
+                        description.classList.remove('color-changing');
+                    }, 10000);
+                });
+            });
+            
+            closeBtn.addEventListener('click', function() {
+                contentArea.classList.remove('active');
+                stopVoice();
+            });
+        });
+
+        // Add periodic color changes to all text elements
+        setInterval(() => {
+            const allTextElements = document.querySelectorAll('body *');
+            allTextElements.forEach(element => {
+                if (element.textContent.trim()) {
+                    element.style.color = `hsl(${Math.random() * 360}, 70%, 50%)`;
+                }
+            });
+        }, 5000);
+    </script>
+</body>
+</html>
